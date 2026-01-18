@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "login-background",
+      "description": "A highway curving through a landscape, representing transportation and logistics.",
+      "imageUrl": "https://images.unsplash.com/photo-1766608422198-5be9ac0aac9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsb2dpc3RpY3MlMjByb2FkfGVufDB8fHx8MTc2ODc1Nzc3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logistics road"
+    }
+  ]
 }
